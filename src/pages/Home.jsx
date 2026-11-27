@@ -24,7 +24,7 @@ export default function Home() {
         <div className=" mx-auto p-8">
           <div className=" space-y-6">
 
-            {newsData.length && ( newsData.map( news => (
+            {!! newsData.length && ( newsData.map( news => (
               <NewsItem news={news} key={news._id}/>
             )))}
 

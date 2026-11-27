@@ -3,7 +3,7 @@ import React from 'react'
 export default function NewsItem({news}) {
     return (
         <>
-            <div className=" bg-white rounded-lg shadow-md overflow-hidden ">
+            <div className="  overflow-hidden rounded-lg border border-gray-300 bg-white p-3 shadow-sm ">
                 <div className=" p-6">
                     <h2 className=' text-2xl font-semibold text-cyan-800'>{news.title}</h2>
                     <p className=' text-gray-600 mt-2'>{news.description}
